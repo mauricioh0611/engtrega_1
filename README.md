@@ -1,5 +1,7 @@
 # 📋 CRUD Básico - PHP + SQLite
 
+[![GitHub](https://img.shields.io/badge/Repositorio-GitHub-181717?style=flat&logo=github)](https://github.com/mauricioh0611/engtrega_1.git)
+
 Aplicación web CRUD (Crear, Leer, Actualizar, Eliminar) desarrollada en **PHP** con base de datos **SQLite** para la gestión de tareas.
 
 ## 📑 Tabla de Contenidos
@@ -39,8 +41,8 @@ php -v
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/crud-php-sqlite.git
-cd crud-php-sqlite
+git clone https://github.com/mauricioh0611/engtrega_1.git
+cd engtrega_1
 ```
 
 ### 2. Iniciar el servidor de desarrollo
