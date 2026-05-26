@@ -181,6 +181,7 @@ Este proyecto está bajo la **Licencia MIT**. Consulta el archivo `LICENSE` para
 ---
 
 <p align="center">
+  <strong>Politecnico GranColombiano</strong><br>
   <strong>Módulo de Integración Continua</strong><br>
   Desarrollado para fines educativos
 </p>
