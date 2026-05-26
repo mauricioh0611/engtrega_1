@@ -1,0 +1,14 @@
+# Archivos de base de datos SQLite
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
