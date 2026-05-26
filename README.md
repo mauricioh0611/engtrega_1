@@ -165,6 +165,15 @@ crud-php-sqlite/
 └── 📌 docs: agregar README con documentación del proyecto
 ```
 
+## 👥 Integrantes
+
+| Nombre | Rol |
+|--------|-----|
+| **Nelson Enriquez Aguilar** | Desarrollador |
+| **Alvaro Holguin Vega** | Desarrollador |
+| **Mauricio Hurtado** | Desarrollador |
+| **Nestor Antonio Romero Guerrero** | Desarrollador |
+
 ## 📄 Licencia
 
 Este proyecto está bajo la **Licencia MIT**. Consulta el archivo `LICENSE` para más información.
